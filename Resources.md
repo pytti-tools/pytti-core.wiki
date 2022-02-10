@@ -3,7 +3,7 @@
 
 
 
-## Prompting Engineering Utilities
+## Prompt Engineering Tools
 
 * [Artist Studies](https://remidurant.com/artists/#) - A great resource for prompt-engineering.
 * [OpenAI Microscope](https://microscope.openai.com/models) - Model feature visualizations, useful to better understand how/what the AI "understands" about the world.
