@@ -20,5 +20,5 @@
 ### Academic/Theoretical Research and Tools
 
 * [OpenAI Microscope](https://microscope.openai.com/models) - Model feature visualizations, useful to better understand how/what the AI "understands" about the world.
-* https://github.com/thunlp/PromptPapers - Mainly focuses on prompt engineering for generator-only model families like T5 and GPT (CLIP is a BERT model).
+* https://github.com/thunlp/PromptPapers - Mainly focuses on prompt engineering for encoder-only models (i.e. auto-regressive) like T5 and GPT, whereas CLIP's text model is a BERT-style decoder (auto-encoding).
 * https://huggingface.co/docs/transformers/bertology 
