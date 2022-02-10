@@ -9,3 +9,4 @@
 * [OpenAI Microscope](https://microscope.openai.com/models) - Model feature visualizations, useful to better understand how/what the AI "understands" about the world.
 * https://www.enchantedlearning.com/wordlist/
 * http://wordnetweb.princeton.edu/perl/webwn
+  * alt: https://en-word.net/
