@@ -2,3 +2,4 @@
 * [Notebooks](https://docs.google.com/document/d/1ON4unvrGC2fSEAHMVb4idopPlWmzM0Lx5cxiOXG47k4/edit)
 * [Artist Studies](https://remidurant.com/artists/#) - A great resource for prompt-engineering.
 * [OpenAI Microscope](https://microscope.openai.com/models) - Model feature visualizations, useful to better understand how/what the AI "understands" about the world.
+* https://www.enchantedlearning.com/wordlist/
