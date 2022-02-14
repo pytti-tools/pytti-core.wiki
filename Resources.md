@@ -2,6 +2,7 @@
 
 * [The Tao of CLIP](https://docs.google.com/document/d/1EvkiHa12ButetruSBr82MJeomHfVRkvczB9-FgqtJ48/edit) - If you feel overwhelmed trying to understand how this all works or what different pytti options do, this may be helpful.
 * [Community Notebooks](https://docs.google.com/document/d/1ON4unvrGC2fSEAHMVb4idopPlWmzM0Lx5cxiOXG47k4/edit)
+* [Eyal Gruss curated list via /r/MediaSynthesis](https://docs.google.com/document/d/1N57oAF7j9SuHcy5zg2VZWhttLwR_uEldeMr-VKzlVIQ/edit)
 
 ## Prompt Engineering Tools
 
