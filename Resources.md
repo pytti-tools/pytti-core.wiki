@@ -26,3 +26,6 @@
   * CLIP's text model is a BERT-famiy, encoder-only model (auto-encoding).
   * Detailed discussion of modern language model architectures: https://huggingface.co/docs/transformers/model_summary
 * https://huggingface.co/docs/transformers/bertology 
+
+### Other Programmativ/Generative Art Tools
+* [Visions of Chaos](https://www.softology.com.au/voc.htm)
