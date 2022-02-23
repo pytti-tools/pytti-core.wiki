@@ -27,5 +27,8 @@
   * Detailed discussion of modern language model architectures: https://huggingface.co/docs/transformers/model_summary
 * https://huggingface.co/docs/transformers/bertology 
 
-### Other Programmativ/Generative Art Tools
+### Other Programmatic/Generative Art Tools
 * [Visions of Chaos](https://www.softology.com.au/voc.htm)
+
+### Misc Image Manipulation Utilities
+* https://renderstuff.com/tools/360-panorama-web-viewer/ - applies a spherical transformation to images
